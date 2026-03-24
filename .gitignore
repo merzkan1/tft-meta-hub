@@ -1,0 +1,37 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Large data/scrape files
+*.html
+!index.html
+svelte_data.json
+svelte_augments_data.json
+svelte_items_data.json
+parsed_guides.json
+item_aug_roster.json
+unit_roster.json
+read_docx_output.txt
+rapor_tr.txt
+report_en.txt
