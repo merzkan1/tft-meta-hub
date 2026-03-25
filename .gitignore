@@ -35,3 +35,10 @@ unit_roster.json
 read_docx_output.txt
 rapor_tr.txt
 report_en.txt
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
